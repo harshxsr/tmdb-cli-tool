@@ -1,0 +1,36 @@
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Java
+*.class
+
+# C / C++
+a.out
+*.dSYM
+
+# Python
+__pycache__/
+
+# Temp files
+untitled*
+
+# Compiled executable
+tmdb-app
+
+# Object files
+*.o
+
+# macOS files
+.DS_Store
+*.dSYM/
+
+# VS Code settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
